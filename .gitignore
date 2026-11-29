@@ -1,0 +1,37 @@
+# 前端依赖与构建产物
+/App/node_modules/
+/App/dist/
+
+# 后端编译产物与运行日志
+/Web/server
+/Web/log/
+*.log
+*.pid
+
+# 本机 Agent 配置、下载的第三方 Skills 和说明
+/.agents/
+/AGENTS.md
+/scripts/AGENTS.md
+
+# 本机 Tunnel 配置脚本（含个人环境信息）
+/scripts/start-tunnel.sh
+/scripts/stop-tunnel.sh
+
+# 环境变量与密钥配置
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.kubeconfig
+
+# 开发环境和系统生成文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
